@@ -4,6 +4,8 @@
 
 Binary classification to predict which customers of a telecom company cancel their service, based on their subscription data. The goal is to understand which characteristics are associated with churn to guide retention strategies.
 
+> **Full version of the project:** [Telco_Churn_JBook](https://github.com/Nataly-Cardenas/Telco_Churn_JBook), with 112 configurations, our own RegionalMAPEM model, a paper and DOI [10.5281/zenodo.24268653](https://doi.org/10.5281/zenodo.24268653). This repository holds the first deliverable (EDA and preprocessing).
+
 <p align="center">
   <a href="https://lauraformore.github.io/Telco_churn_prediction_ML/"><img src="https://img.shields.io/badge/Read%20the%20book-2C5364?style=for-the-badge"/></a>
   <a href="https://dash-telco-churn-ml.onrender.com/"><img src="https://img.shields.io/badge/Live%20dashboard-2C99B8?style=for-the-badge"/></a>

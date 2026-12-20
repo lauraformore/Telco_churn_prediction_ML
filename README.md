@@ -4,6 +4,8 @@
 
 Clasificación binaria para predecir qué clientes de una compañía de telecomunicaciones cancelan el servicio, a partir de sus datos de suscripción. El objetivo es entender qué características se asocian con el abandono para orientar estrategias de retención.
 
+> **Versión completa del proyecto:** [Telco_Churn_JBook](https://github.com/Nataly-Cardenas/Telco_Churn_JBook), con 112 configuraciones, el modelo propio RegionalMAPEM, paper y DOI [10.5281/zenodo.24268653](https://doi.org/10.5281/zenodo.24268653). Este repositorio contiene la primera entrega (EDA y preprocesamiento).
+
 <p align="center">
   <a href="https://lauraformore.github.io/Telco_churn_prediction_ML/"><img src="https://img.shields.io/badge/Ver%20libro-2C5364?style=for-the-badge"/></a>
   <a href="https://dash-telco-churn-ml.onrender.com/"><img src="https://img.shields.io/badge/Dashboard%20en%20vivo-2C99B8?style=for-the-badge"/></a>
